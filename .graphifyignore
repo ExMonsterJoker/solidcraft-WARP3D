@@ -1,0 +1,77 @@
+﻿# Graphify UI/UX-only index (Option B): 5 foundation crates + ui-egui shell.
+# Everything else (CAD kernel, solidcore, vendor/, CAD-domain ui-egui
+# feature modules and tests) is excluded. Target: <22k nodes.
+
+# Ignore everything by default
+*
+
+# Core reusable UI crates
+!crates/
+!crates/ui-kit/
+!crates/ui-kit/**
+!crates/theme/
+!crates/theme/**
+!crates/panel-layout/
+!crates/panel-layout/**
+!crates/ui-text/
+!crates/ui-text/**
+!crates/ui-registry/
+!crates/ui-registry/**
+
+# ui-egui shell: crate root and re-included directories
+!crates/ui-egui/
+!crates/ui-egui/src/
+!crates/ui-egui/src/lib.rs
+!crates/ui-egui/src/panel_runtime/
+!crates/ui-egui/src/panel_runtime/**
+!crates/ui-egui/src/browser/
+!crates/ui-egui/src/browser/**
+!crates/ui-egui/src/dialogs/
+!crates/ui-egui/src/dialogs/**
+!crates/ui-egui/src/dialogs_assembly/
+!crates/ui-egui/src/dialogs_assembly/**
+!crates/ui-egui/src/prefs/
+!crates/ui-egui/src/prefs/**
+!crates/ui-egui/src/modules/
+!crates/ui-egui/src/modules/**
+!crates/ui-egui/src/timeline_left/
+!crates/ui-egui/src/timeline_left/**
+!crates/ui-egui/src/timeline_2d/
+!crates/ui-egui/src/timeline_2d/**
+!crates/ui-egui/src/update/
+!crates/ui-egui/src/update/**
+!crates/ui-egui/src/issue_report/
+!crates/ui-egui/src/issue_report/**
+!crates/ui-egui/src/agent_chat/
+!crates/ui-egui/src/agent_chat/**
+
+# ui-egui shell: root-level app-shell files (panels, dialogs framework,
+# browser/inspector, toolbar, navigation, documents, timeline, prefs)
+!crates/ui-egui/src/dialogs.rs
+!crates/ui-egui/src/dialog_descriptor.rs
+!crates/ui-egui/src/dialog_drag_undo.rs
+!crates/ui-egui/src/browser*.rs
+!crates/ui-egui/src/context_menu*.rs
+!crates/ui-egui/src/prefs.rs
+!crates/ui-egui/src/toolbar.rs
+!crates/ui-egui/src/navigation.rs
+!crates/ui-egui/src/documents.rs
+!crates/ui-egui/src/timeline.rs
+!crates/ui-egui/src/design_properties.rs
+!crates/ui-egui/src/design_view_ui.rs
+!crates/ui-egui/src/canvas.rs
+!crates/ui-egui/src/app_bar_custom.rs
+!crates/ui-egui/src/command_help.rs
+!crates/ui-egui/src/file_load.rs
+!crates/ui-egui/src/i18n.rs
+!crates/ui-egui/src/render_workspace.rs
+!crates/ui-egui/src/issue_report.rs
+
+# Still drop tests, generated assets, and locales
+**/tests/**
+**/benches/**
+**/*_tests.rs
+**/*_test.rs
+**/*.json
+**/*.svg
+**/*.png
